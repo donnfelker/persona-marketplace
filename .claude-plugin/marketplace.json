@@ -1,0 +1,16 @@
+{
+  "name": "persona-marketplace",
+  "owner": { "name": "Donn Felker" },
+  "metadata": {
+    "description": "A collection of writing persona plugins for Claude Code that let you generate content in distinct character voices.",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "writing-personas",
+      "source": "./plugins/writing-personas",
+      "description": "Three creative writing personas — cowboy, pirate, and robot — for generating content in distinct character voices."
+    }
+  ]
+}
